@@ -47,7 +47,7 @@ Each value within the property hierarchy emerges from a function termed as an At
 
 #### Validation
 
-Lastly, the domain of validation functions emerges. These functions bear a resemblance to Qualifications but operate on an individual property of the Asset rather than its entirety. They're akin to unit tests, facilitating real-time feedback in the UI if a value is misconfigured or erroneous. A case in point: The Security Group Asset employs a Validation function to verify that the description is confined to 256 or fewer permissible characters.
+Lastly, the domain of validation functions. These functions bear a resemblance to Qualifications but operate on an individual property of the Asset rather than its entirety. They're akin to unit tests, facilitating real-time feedback in the UI if a value is misconfigured or erroneous. A case in point: The Security Group Asset employs a Validation function to verify that the description is confined to 256 or fewer permissible characters.
 
 ### Bringing It All Together
 
