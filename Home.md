@@ -11,7 +11,10 @@ System Initiative is a collaborative power tool designed to remove the papercuts
 
 ### Assets
 
+
 An asset is characterized by its Schema, a hierarchical structure of properties often called as “attributes”. Each of these properties consists of a key-value pair, with the value being the resultant output of a particular function.
+
+<img width="1905" alt="Highlight Asset" src="https://github.com/systeminit/si/assets/34011041/4e560014-9415-4304-bd51-69891cf32e33">
 
 There are three main types of properties:
 
@@ -21,9 +24,14 @@ There are three main types of properties:
 
 > Note: The terms "property" and "attribute" are often used interchangeably in various contexts.
 
+<img width="1913" alt="Highlight Attributes" src="https://github.com/systeminit/si/assets/34011041/0ab2d4d1-daeb-4b58-b7f6-b3e091064e2f">
+
 ### Functions
 
 In the System Initiative, everything is a product of Typescript function execution. Let's delve deeper into the types of functions and their purposes.
+
+<img width="1914" alt="Highlight Functions" src="https://github.com/systeminit/si/assets/34011041/9461a4e7-fbd8-43e7-becc-e9e6bbda860a">
+
 
 #### Action
 
