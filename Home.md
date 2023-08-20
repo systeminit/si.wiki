@@ -1,6 +1,3 @@
-
-# Home
-
 System Initiative is a collaborative power tool designed to remove the papercuts from DevOps work.
 
 1. Full-fidelity models use their relationships to infer configuration dynamically, then automatically generate any necessary code for you.
